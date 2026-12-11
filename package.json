@@ -22,7 +22,7 @@
     "@yudiel/react-qr-scanner": "^2.1.0",
     "axios": "^1.7.9",
     "cookie": "^0.7.0",
-    "expo": "^52.0.28",
+    "expo": "^58.1.2",
     "expo-constants": "^17.0.5",
     "expo-linking": "^7.0.5",
     "expo-router": "^3.1.0",
